@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap');
+
+html {
+  scroll-behavior: smooth;
+}
+@theme {
+  --color-orion-blue: #002B5B;
+  --color-orion-gold: #C5A059;
+  --color-orion-dark: #1A1A1A;
+  --color-orion-gray: #F4F4F4;
+  --color-orion-slate: #4A5568;
+  --font-display: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply text-orion-dark font-sans bg-white;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display text-orion-blue;
+  }
+}
+
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease-out;
+}
+
+.reveal-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.glass-nav {
+  @apply bg-white/90 backdrop-blur-md border-b border-gray-100;
+}
+
+.whatsapp-bubble {
+  @apply fixed bottom-6 right-6 bg-[#25D366] text-white p-4 rounded-full shadow-lg cursor-pointer hover:scale-110 transition-transform z-50;
+}
