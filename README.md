@@ -1,16 +1,29 @@
-# React + Vite
+Orion Agency – AI Automation System
+Descripción
+Orion Agency es una plataforma web que utiliza inteligencia artificial para automatizar la captación, calificación y gestión de clientes potenciales (leads) en el sector de bienes raíces.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+-Funcionalidades principales
+Chatbot con IA para atención automática
+Calificación inteligente de leads
+Captura de datos de clientes
+Agendamiento automático de citas
+Integración con workflows usando n8n
+Almacenamiento en Google Sheets como CRM
 
-Currently, two official plugins are available:
+-Flujo del sistema
+Usuario entra a la web
+Interactúa con el chatbot
+El sistema detecta si es un cliente potencial
+Se capturan los datos automáticamente
+Se envían a n8n
+Se procesan los datos
+Se almacenan en Google Sheets
+Se agenda una cita
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+-Tecnologías utilizadas
+React + Vite
+Tailwind CSS
+IA (API de lenguaje)
+n8n (automatización)
+Google Sheets (CRM)
+Vercel (deploy)
